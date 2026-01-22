@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+VisualStudioVersion = 15.0.33026.149
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{159641D6-6404-4A2A-AE62-294DE0FE8301}") = "DoNotCallIntegration", "Integration Services Project1\DoNotCallIntegration.dtproj", "{12100EFC-2F07-4F06-9B2A-36A6D2B567B2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Development|Default = Development|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{12100EFC-2F07-4F06-9B2A-36A6D2B567B2}.Development|Default.ActiveCfg = Development
+		{12100EFC-2F07-4F06-9B2A-36A6D2B567B2}.Development|Default.Build.0 = Development
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2E79CC83-15CF-4B47-97C6-BA4A97B5CC28}
+	EndGlobalSection
+EndGlobal
